@@ -31,6 +31,8 @@ PAGE_SPECS = {
     "HomeInventory_web/how-to-keep-track-of-moving-boxes/index.html": f"{SITE_BASE}how-to-keep-track-of-moving-boxes/",
     "HomeInventory_web/find-items-without-opening-boxes/index.html": f"{SITE_BASE}find-items-without-opening-boxes/",
     "HomeInventory_web/qr-labels-for-storage-boxes/index.html": f"{SITE_BASE}qr-labels-for-storage-boxes/",
+    "HomeInventory_web/how-to-organize-a-storage-unit/index.html": f"{SITE_BASE}how-to-organize-a-storage-unit/",
+    "HomeInventory_web/how-to-create-a-home-inventory/index.html": f"{SITE_BASE}how-to-create-a-home-inventory/",
     "HomeInventory_web/support/index.html": f"{SITE_BASE}support/",
 }
 REQUIRED_PAGES = tuple(PAGE_SPECS)
