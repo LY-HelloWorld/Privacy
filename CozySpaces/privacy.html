@@ -21,26 +21,34 @@
   </nav>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective December 13, 2026 · CozySpaces · com.cozyspaces.app</p>
+    <p class="meta">Effective December 17, 2026 · CozySpaces · com.cozyspaces.app</p>
     <p>This policy describes how CozySpaces Team ("we") handles information in the CozySpaces iOS app. Contact us at <a href="mailto:luoyi9932@gmail.com">luoyi9932@gmail.com</a>.</p>
 
     <h2>1. What CozySpaces does</h2>
-    <p>CozySpaces is an offline spatial ambient sound app for iOS. It plays bundled night-train ambient audio and subtle random environmental sounds that adapt to the seat you explore inside the carriage, with an independent mixer, sleep timer, and lock-screen playback controls.</p>
+    <p>CozySpaces is an offline-first spatial ambient sound app for iOS. It plays bundled night-train ambient audio and natural environmental sounds that adapt as you explore five carriage spaces, with an independent mixer, weather and sky atmosphere controls, sleep and focus timers, and lock-screen playback controls.</p>
 
     <h2>2. Data kept only on your device</h2>
-    <p>CozySpaces stores only lightweight app preferences locally on your device using iOS <code>UserDefaults</code>: your last selected seat, saved sound mix volumes, toggles, and custom presets, preferred sleep timer duration, local night tickets and listening minutes, cabin lighting preference, chosen app language, and whether you have dismissed the initial gesture tip. These settings remain on your device and are never transmitted to any developer-operated server.</p>
-    <p>CozySpaces has no account system and requires no sign-in. It does not request access to your contacts, location, camera, microphone, or health data. If you choose to save your Night Ticket image, CozySpaces asks for add-only access to Photos and saves that image to your photo library on your device; it does not read or upload your existing photos. It contains no advertising SDKs, no third-party analytics SDKs, no advertising identifiers, and no cross-app tracking.</p>
+    <p>CozySpaces stores lightweight app preferences locally on your device using iOS <code>UserDefaults</code>: your last selected space, saved sound mix volumes, toggles, weather and time-of-day preferences, custom presets, preferred sleep timer duration, local night tickets, listening minutes, discovered carriage secrets, suitcase sticker progress, cabin lighting preference, chosen app language, and whether you have dismissed the initial gesture tip. These preferences remain on your device.</p>
+    <p>CozySpaces has no account system and requires no sign-in. It does not request access to your contacts, location, camera, microphone, or health data. If you choose to save your Night Ticket image, CozySpaces asks for add-only access to Photos and saves that image to your photo library on your device; it does not read or upload your existing photos.</p>
 
-    <h2>3. Offline playback and Apple services</h2>
-    <p>All audio assets are bundled inside the app so playback works completely offline, including in Airplane Mode. When you choose to unlock the full scene or restore a previous purchase, Apple processes the transaction through the App Store and StoreKit. CozySpaces verifies purchase entitlements locally via StoreKit 2; we do not receive your payment details, billing address, or Apple Account credentials. Apple may process App Store downloads, device backups, and crash diagnostics under Apple's own privacy policy and your iOS settings.</p>
+    <h2>3. Anonymous analytics and crash diagnostics</h2>
+    <p>To understand which carriage features people enjoy and to diagnose crashes or audio interruptions, CozySpaces uses <strong>Google Firebase Analytics</strong> (configured without AdSupport / IDFA) and <strong>Firebase Crashlytics</strong>. This data is strictly non-personal and <strong>not linked to your identity</strong>:</p>
+    <ul>
+      <li><strong>Product Interaction (Usage Data):</strong> anonymous feature interaction events such as selected carriage space, weather or time-of-day changes, mixer or preset usage, timer completions, and in-app purchase funnel states.</li>
+      <li><strong>Crash Data &amp; Other Diagnostic Data:</strong> crash stack traces, app version, iOS version, device model, and non-fatal audio or StoreKit error context (such as current carriage space and playback state) used solely to fix bugs and improve stability.</li>
+    </ul>
+    <p>CozySpaces contains <strong>no advertising SDKs</strong>, does not access Apple's Advertising Identifier (IDFA), does not display ads, and performs <strong>no cross-app tracking</strong>. Analytics and crash data are processed by Google Firebase in accordance with the <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security Policy</a>.</p>
 
-    <h2>4. Retention and deletion</h2>
-    <p>Local preferences stay on your device until you change them or delete CozySpaces. Deleting the app removes its locally stored preferences from your device (subject to your personal iCloud or device backup settings). Because we do not collect or store any personal data on our own servers, we hold no copy of your data.</p>
+    <h2>4. Offline playback and Apple services</h2>
+    <p>All audio assets are bundled inside the app so playback works completely offline, including in Airplane Mode. When you choose to unlock full access or restore a previous purchase, Apple processes the transaction through the App Store and StoreKit. CozySpaces verifies purchase entitlements locally via StoreKit 2; we do not receive your payment details, billing address, or Apple Account credentials. Apple may process App Store downloads, device backups, and crash diagnostics under Apple's own privacy policy and your iOS settings.</p>
 
-    <h2>5. Children's privacy</h2>
+    <h2>5. Retention and deletion</h2>
+    <p>Local preferences stay on your device until you change them or delete CozySpaces. Deleting the app removes its locally stored preferences from your device (subject to your personal iCloud or device backup settings). Anonymous Firebase Analytics and Crashlytics diagnostic data are retained only as long as needed for product improvement and stability monitoring under standard Firebase retention schedules.</p>
+
+    <h2>6. Children's privacy</h2>
     <p>CozySpaces is a general-audience relaxation and focus tool and does not knowingly collect personal information from children or any other users.</p>
 
-    <h2>6. Contact and changes</h2>
+    <h2>7. Contact and changes</h2>
     <p>If you have any questions about this Privacy Policy, email <a href="mailto:luoyi9932@gmail.com">luoyi9932@gmail.com</a>. If we update this policy to reflect changes in the app, we will publish the revised version on this page with an updated effective date.</p>
   </main>
 </body>
