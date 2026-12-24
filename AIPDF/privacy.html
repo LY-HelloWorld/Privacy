@@ -28,14 +28,14 @@
     <p>AIPDF is an offline-first, privacy-focused PDF utility for iPhone, iPhone Duo, and iPad. It provides target-size compression, true offline redaction with on-device Vision OCR PII auto-detection, merging, splitting, page organization, signing and flattening, password lock/unlock, document scanning, and local image conversion.</p>
 
     <h2>2. Documents never leave your device</h2>
-    <p>All PDF processing happens strictly on your device using Apple's native frameworks (<code>PDFKit</code>, <code>CoreGraphics</code>, <code>Vision</code>, <code>VisionKit</code>, and <code>PencilKit</code>). AIPDF has no account system, no advertising SDKs, no advertising identifiers, and no cross-app tracking. Zero bytes of your PDF documents, filenames, file paths, OCR output, or passwords are ever uploaded to any server.</p>
+    <p>All PDF processing happens strictly on your device using Apple's native frameworks (<code>PDFKit</code>, <code>CoreGraphics</code>, <code>Vision</code>, <code>VisionKit</code>, and <code>PencilKit</code>). AIPDF has no account system, no advertising SDKs, no advertising identifiers (no IDFA), and no cross-app tracking. Zero bytes of your PDF documents, filenames, file paths, OCR output, or passwords are ever uploaded to any server.</p>
     <p>Recent document metadata, imported/exported files, and saved handwritten signatures are stored locally inside the app sandbox (<code>Application Support/AIPDF/</code>). Free-tier daily usage counters and diagnostic opt-in preference are stored locally in iOS <code>UserDefaults</code>.</p>
 
     <h2>3. Optional anonymous diagnostics &amp; crash reporting</h2>
-    <p>To keep the app reliable and understand feature usage, AIPDF uses Google <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong> strictly for unlinked, non-personal diagnostic data:</p>
+    <p>To keep the app reliable and understand aggregate feature usage, AIPDF uses Google <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong> (core measurement without advertising/IDFA frameworks) strictly for unlinked, non-personal diagnostic data:</p>
     <ul>
-      <li><strong>Crash &amp; performance data:</strong> Anonymous crash logs and non-fatal error codes (never document text, filenames, or paths).</li>
-      <li><strong>Product interaction events:</strong> Anonymous feature counts and purchase funnel events (e.g., tool opened, export completed, paywall viewed, purchase succeeded).</li>
+      <li><strong>Crash, performance &amp; diagnostic data:</strong> Anonymous crash logs and non-fatal error enum codes (never document text, filenames, or paths).</li>
+      <li><strong>Product interaction, purchase funnel &amp; app instance ID:</strong> Anonymous feature counts, non-consumable purchase completion totals, and an unlinked Firebase installation/app-instance identifier.</li>
       <li><strong>Your control:</strong> You can disable anonymous diagnostics and crash reporting at any time inside the app's <strong>Privacy</strong> tab (<em>Share Anonymous Diagnostics</em> toggle).</li>
     </ul>
 
