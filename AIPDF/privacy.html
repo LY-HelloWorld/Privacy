@@ -21,33 +21,41 @@
   </nav>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective December 23, 2026 · AIPDF · com.aipdf.app</p>
+    <p class="meta">Effective December 24, 2026 · AIPDF · com.aipdf.app</p>
     <p>This policy describes how AIPDF Team ("we") handles information in the AIPDF iOS and iPadOS app. Contact us at <a href="mailto:luoyi9932@gmail.com">luoyi9932@gmail.com</a>.</p>
 
     <h2>1. What AIPDF does</h2>
-    <p>AIPDF is a 100% offline, privacy-first PDF utility for iPhone, iPhone Duo, and iPad. It provides target-size compression, true offline redaction with on-device Vision OCR PII auto-detection, merging, splitting, page organization, signing and flattening, password lock/unlock, document scanning, and local image conversion.</p>
+    <p>AIPDF is an offline-first, privacy-focused PDF utility for iPhone, iPhone Duo, and iPad. It provides target-size compression, true offline redaction with on-device Vision OCR PII auto-detection, merging, splitting, page organization, signing and flattening, password lock/unlock, document scanning, and local image conversion.</p>
 
-    <h2>2. Zero data collection &amp; on-device processing</h2>
-    <p>All document processing happens strictly on your device using Apple's native frameworks (<code>PDFKit</code>, <code>CoreGraphics</code>, <code>Vision</code>, <code>VisionKit</code>, and <code>PencilKit</code>). AIPDF has no account system, no cloud backend, no advertising SDKs, no third-party analytics SDKs, no advertising identifiers, and no cross-app tracking. Zero bytes of your documents are uploaded to any developer-operated server.</p>
-    <p>Recent document metadata, imported/exported files, and saved handwritten signatures are stored locally inside the app sandbox (<code>Application Support/AIPDF/</code>). Lightweight free-tier daily usage counters are stored locally in iOS <code>UserDefaults</code>.</p>
+    <h2>2. Documents never leave your device</h2>
+    <p>All PDF processing happens strictly on your device using Apple's native frameworks (<code>PDFKit</code>, <code>CoreGraphics</code>, <code>Vision</code>, <code>VisionKit</code>, and <code>PencilKit</code>). AIPDF has no account system, no advertising SDKs, no advertising identifiers, and no cross-app tracking. Zero bytes of your PDF documents, filenames, file paths, OCR output, or passwords are ever uploaded to any server.</p>
+    <p>Recent document metadata, imported/exported files, and saved handwritten signatures are stored locally inside the app sandbox (<code>Application Support/AIPDF/</code>). Free-tier daily usage counters and diagnostic opt-in preference are stored locally in iOS <code>UserDefaults</code>.</p>
 
-    <h2>3. Permissions</h2>
+    <h2>3. Optional anonymous diagnostics &amp; crash reporting</h2>
+    <p>To keep the app reliable and understand feature usage, AIPDF uses Google <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong> strictly for unlinked, non-personal diagnostic data:</p>
+    <ul>
+      <li><strong>Crash &amp; performance data:</strong> Anonymous crash logs and non-fatal error codes (never document text, filenames, or paths).</li>
+      <li><strong>Product interaction events:</strong> Anonymous feature counts and purchase funnel events (e.g., tool opened, export completed, paywall viewed, purchase succeeded).</li>
+      <li><strong>Your control:</strong> You can disable anonymous diagnostics and crash reporting at any time inside the app's <strong>Privacy</strong> tab (<em>Share Anonymous Diagnostics</em> toggle).</li>
+    </ul>
+
+    <h2>4. Permissions</h2>
     <ul>
       <li><strong>Camera:</strong> Requested only when you choose to scan physical documents into PDFs locally via Apple <code>VisionKit</code>.</li>
       <li><strong>Photos:</strong> Requested only when you choose images to convert into PDFs locally.</li>
     </ul>
 
-    <h2>4. In-app purchases and Apple services</h2>
-    <p>AIPDF offers an optional one-time, non-consumable Pro unlock (<code>com.aipdf.pro.lifetime</code>) processed exclusively by Apple through the App Store and StoreKit 2. We do not receive your payment details, billing address, or Apple Account credentials. Apple may process App Store downloads, device backups, and crash diagnostics under Apple's own privacy policy and your iOS settings.</p>
+    <h2>5. In-app purchases and Apple services</h2>
+    <p>AIPDF offers an optional one-time, non-consumable Pro unlock (<code>com.aipdf.pro.lifetime</code>) processed exclusively by Apple through the App Store and StoreKit 2. We do not receive your payment details, billing address, or Apple Account credentials.</p>
 
-    <h2>5. Retention and deletion</h2>
-    <p>You can clear temporary processing caches at any time inside the app's <strong>Privacy</strong> tab. Deleting AIPDF removes all locally stored preferences, signatures, and sandboxed copies from your device (subject to your personal iCloud or device backup settings). Because we do not collect or store any personal data on our own servers, we hold no copy of your data.</p>
+    <h2>6. Retention and deletion</h2>
+    <p>You can clear temporary processing caches at any time inside the app's <strong>Privacy</strong> tab. Deleting AIPDF removes all locally stored preferences, signatures, and sandboxed copies from your device. For questions about Firebase diagnostics retention, see Google's Firebase privacy terms.</p>
 
-    <h2>6. Children's privacy</h2>
-    <p>AIPDF is a general-audience document utility and does not knowingly collect personal information from children or any other users.</p>
+    <h2>7. Children's privacy</h2>
+    <p>AIPDF is a general-audience document utility and does not knowingly collect personal information from children.</p>
 
-    <h2>7. Contact and changes</h2>
-    <p>If you have any questions about this Privacy Policy, email <a href="mailto:luoyi9932@gmail.com">luoyi9932@gmail.com</a>. If we update this policy to reflect changes in the app, we will publish the revised version on this page with an updated effective date.</p>
+    <h2>8. Contact and changes</h2>
+    <p>If you have any questions about this Privacy Policy, email <a href="mailto:luoyi9932@gmail.com">luoyi9932@gmail.com</a>.</p>
   </main>
 </body>
 </html>
