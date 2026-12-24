@@ -28,15 +28,16 @@
     <p>AIPDF is an offline-first, privacy-focused PDF utility for iPhone, iPhone Duo, and iPad. It provides target-size compression, true offline redaction with on-device Vision OCR PII auto-detection, merging, splitting, page organization, signing and flattening, password lock/unlock, document scanning, and local image conversion.</p>
 
     <h2>2. Documents never leave your device</h2>
-    <p>All PDF processing happens strictly on your device using Apple's native frameworks (<code>PDFKit</code>, <code>CoreGraphics</code>, <code>Vision</code>, <code>VisionKit</code>, and <code>PencilKit</code>). AIPDF has no account system, no advertising SDKs, no advertising identifiers (no IDFA), and no cross-app tracking. Zero bytes of your PDF documents, filenames, file paths, OCR output, or passwords are ever uploaded to any server.</p>
+    <p>All PDF processing happens strictly on your device using Apple's native frameworks (<code>PDFKit</code>, <code>CoreGraphics</code>, <code>Vision</code>, <code>VisionKit</code>, and <code>PencilKit</code>). AIPDF has no account registration system, no advertising SDKs, no advertising identifiers (no IDFA / no App Tracking Transparency tracking), and no cross-app tracking. Zero bytes of your PDF documents, filenames, file paths, OCR output, handwritten signatures, or document passwords are ever uploaded to any developer or third-party server.</p>
     <p>Recent document metadata, imported/exported files, and saved handwritten signatures are stored locally inside the app sandbox (<code>Application Support/AIPDF/</code>). Free-tier daily usage counters and diagnostic opt-in preference are stored locally in iOS <code>UserDefaults</code>.</p>
 
-    <h2>3. Optional anonymous diagnostics &amp; crash reporting</h2>
-    <p>To keep the app reliable and understand aggregate feature usage, AIPDF uses Google <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong> (core measurement without advertising/IDFA frameworks) strictly for unlinked, non-personal diagnostic data:</p>
+    <h2>3. Optional anonymous diagnostics, crash reporting &amp; purchase funnel</h2>
+    <p>To keep the app reliable and understand aggregate feature and subscription funnel performance, Release App Store builds of AIPDF use Google <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong> (core measurement without advertising/IDFA frameworks) strictly for unlinked, non-personal diagnostic data:</p>
     <ul>
-      <li><strong>Crash, performance &amp; diagnostic data:</strong> Anonymous crash logs and non-fatal error enum codes (never document text, filenames, or paths).</li>
-      <li><strong>Product interaction, purchase funnel &amp; app instance ID:</strong> Anonymous feature counts, Pro purchase/subscription completion totals, and an unlinked Firebase installation/app-instance identifier.</li>
-      <li><strong>Your control:</strong> You can disable anonymous diagnostics and crash reporting at any time inside the app's <strong>Privacy</strong> tab (<em>Share Anonymous Diagnostics</em> toggle).</li>
+      <li><strong>Crash, performance &amp; diagnostic data:</strong> Anonymous crash stack traces, app version, OS/device model metadata, and bounded non-fatal error enum codes (never PDF text, filenames, or file paths).</li>
+      <li><strong>Product interaction, subscription/purchase funnel &amp; app instance ID:</strong> Anonymous tool export counts, paywall trigger source, selected plan (<code>monthly</code>, <code>yearly</code>, or <code>lifetime</code>), StoreKit product identifier, purchase/restore status, StoreKit transaction identifier, numeric price, currency code, boolean Pro entitlement state, and an unlinked Firebase installation/app-instance identifier.</li>
+      <li><strong>No ad profiling or data sales:</strong> We never sell data or share Firebase events with data brokers or ad networks.</li>
+      <li><strong>Your control (instant opt-out):</strong> You can turn off all anonymous diagnostics and crash collection at any time inside the app's <strong>Privacy</strong> tab (<em>Share Anonymous Diagnostics</em> toggle).</li>
     </ul>
 
     <h2>4. Permissions</h2>
@@ -45,17 +46,21 @@
       <li><strong>Photos:</strong> Requested only when you choose images to convert into PDFs locally.</li>
     </ul>
 
-    <h2>5. In-app purchases and Apple services</h2>
-    <p>AIPDF offers optional Pro plans — Lifetime non-consumable unlock (<code>com.ly.aipdf.pro.lifetime</code>) and auto-renewable Annual (<code>com.ly.aipdf.pro.yearly</code>) or Monthly (<code>com.ly.aipdf.pro.monthly</code>) subscriptions — processed exclusively by Apple through the App Store and StoreKit 2. We do not receive your payment details, billing address, or Apple Account credentials.</p>
+    <h2>5. Subscriptions, Lifetime purchase &amp; Apple StoreKit 2</h2>
+    <p>AIPDF offers optional Pro access via auto-renewable Monthly (<code>com.ly.aipdf.pro.monthly</code>) and Annual (<code>com.ly.aipdf.pro.yearly</code>) subscriptions, as well as a one-time non-consumable Lifetime unlock (<code>com.ly.aipdf.pro.lifetime</code>, Family Sharing not enabled). All billing, renewals, cancellations, refunds, and receipt/entitlement verification are processed directly by Apple under Apple's privacy policy and Media Services Terms.</p>
+    <p>AIPDF checks active subscription status, expiration dates, revocations, and lifetime entitlements locally on your device using Apple-signed StoreKit 2 transactions (<code>Transaction.currentEntitlements</code> and <code>AppStore.sync()</code>) without requiring an AIPDF user account or developer-operated billing server. We never receive or store your payment card numbers, billing address, or Apple Account credentials.</p>
 
     <h2>6. Retention and deletion</h2>
-    <p>You can clear temporary processing caches at any time inside the app's <strong>Privacy</strong> tab. Deleting AIPDF removes all locally stored preferences, signatures, and sandboxed copies from your device. For questions about Firebase diagnostics retention, see Google's Firebase privacy terms.</p>
+    <p>You can clear temporary processing caches or remove recent files at any time inside the app. Uninstalling AIPDF deletes all locally stored preferences, saved signatures, and sandboxed document copies from your device (note: uninstalling the app does not cancel an active Apple subscription — manage subscriptions in iOS <strong>Settings → [Your Name] → Subscriptions</strong>). Firebase retains anonymous analytics and crash diagnostics according to standard project retention policies.</p>
 
-    <h2>7. Children's privacy</h2>
-    <p>AIPDF is a general-audience document utility and does not knowingly collect personal information from children.</p>
+    <h2>7. Regional privacy rights</h2>
+    <p>Depending on your jurisdiction (including the EEA, United Kingdom, California, China, and other regions), you may have rights regarding access, deletion, restriction, objection, or withdrawal of consent. Because your documents exist solely on your device, you have direct local control to delete them at any time, and you may withdraw diagnostic collection consent immediately via <strong>Privacy → Share Anonymous Diagnostics</strong>.</p>
 
-    <h2>8. Contact and changes</h2>
-    <p>If you have any questions about this Privacy Policy, email <a href="mailto:luoyi9932@gmail.com">luoyi9932@gmail.com</a>.</p>
+    <h2>8. Children's privacy</h2>
+    <p>AIPDF is a general-audience document utility not directed to children under 13 (or the minimum age in your jurisdiction), and we do not knowingly collect personal information from children.</p>
+
+    <h2>9. Contact and changes</h2>
+    <p>We may update this Privacy Policy as the app or legal requirements evolve and will post the revised effective date on this page. Questions? Email <a href="mailto:luoyi9932@gmail.com">luoyi9932@gmail.com</a>.</p>
   </main>
 </body>
 </html>
